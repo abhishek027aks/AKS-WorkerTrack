@@ -1,223 +1,165 @@
+# AKS WorkerTrack
+
 <p align="center">
-  <img src="assets/logo/logo.png" alt="AKS WorkerTrack Logo" width="160">
+  <img src="branding/logo.png" alt="AKS WorkerTrack Logo" width="180">
 </p>
 
-<h1 align="center">AKS WorkerTrack</h1>
+<h3 align="center">
+Offline-First Worker Management System for Contractors
+</h3>
 
 <p align="center">
-<b>Offline-First Worker Management System for Contractors</b>
-</p>
-
-<p align="center">
-
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Offline-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material_3-Google-4285F4?style=for-the-badge)
-![Riverpod](https://img.shields.io/badge/Riverpod-State_Management-40C4FF?style=for-the-badge)
-![Go Router](https://img.shields.io/badge/GoRouter-Navigation-00C853?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-Android-success?style=for-the-badge)
-
-</p>
-
-<p align="center">
-
-Modern • Offline • Fast • Secure • Scalable • Clean Architecture
-
+Manage Workers • Attendance • Wages • Advances • Work Entries • Materials • Salary Settlements • Reports
 </p>
 
 ---
 
-# 📖 About
+## 📱 About
 
-AKS WorkerTrack is a **production-quality Flutter application** built specifically for **Contractors (Thekedar)** to efficiently manage workers, attendance, wages, advances, work entries, materials, salary settlements, and reports.
+**AKS WorkerTrack** is a modern **offline-first Flutter application** built specifically for **Contractors (Thekedar)**.
 
-Unlike traditional business applications, AKS WorkerTrack works **100% Offline** using SQLite. No internet connection, no cloud dependency, and no online payment integrations are required.
+It helps contractors efficiently manage workers, attendance, wages, advances, work records, materials, salary settlements, and reports without requiring an internet connection.
 
----
-
-# ✨ Key Features
-
-## 👷 Worker Management
-
-- Worker Profile
-- Worker Photo
-- Mobile Number
-- Address
-- Aadhaar (Optional)
-- Emergency Contact
-- Worker Status
-- Notes
+The application is designed with **Clean Architecture**, **Material 3**, and **SQLite** to provide a fast, reliable, and production-ready experience.
 
 ---
 
-## 🏗 Site Management
+# ✨ Features
 
-- Multiple Construction Sites
-- Client Details
-- Site Address
-- Site Status
-- Worker Assignment
+### 👷 Worker Management
 
----
+* Worker Profile
+* Worker Photo
+* Contact Information
+* Worker Status
+* Emergency Contact
 
-## 📅 Attendance
+### 🏗 Site Management
 
-- Present
-- Absent
-- Half Day
-- Leave
-- Holiday
+* Multiple Sites
+* Client Details
+* Site Information
+* Worker Assignment
 
-- Daily Attendance
-- Monthly Summary
-- Calendar View
+### 📅 Attendance
 
----
+* Present
+* Absent
+* Half Day
+* Leave
+* Holiday
+* Monthly Summary
+* Attendance Calendar
 
-## 💰 Wage Management
+### 💰 Wage Management
 
-- Daily Wage
-- Custom Wage
-- Overtime Rate
+* Daily Wage
+* Custom Wage
+* Overtime Rate
 
----
+### 💵 Advance Management
 
-## 💵 Advance Management
+* Manual Advance Entry
+* Payment History
+* Notes
 
-- Manual Advance Entry
-- Advance History
-- Notes
+### 🛠 Work Entry
 
----
+* Daily Work Entry
+* Work Description
+* Work Value
+* Site Selection
 
-## 🛠 Work Entry
+### ⚖ Automatic Balance Calculation
 
-- Daily Work Record
-- Work Description
-- Site Selection
-- Work Value
+* Total Advance
+* Total Work Value
+* Remaining Balance
+* Amount Payable
 
----
+### 📦 Material Management
 
-## ⚖ Automatic Balance Calculation
+* Helmet
+* Gloves
+* Shoes
+* Tools
+* Machines
+* Cement
+* Steel
+* Pipe
+* Custom Materials
+* Issue & Return Tracking
 
-Automatically calculate
+### 📷 Photos
 
-Advance Given
+* Worker Photos
+* Work Progress Photos
+* Material Photos
 
-↓
+### 💼 Salary Settlement
 
-Work Value
+* Settlement History
+* Paid Amount
+* Remaining Balance
+* Notes
 
-↓
+### 📊 Reports
 
-Remaining Balance
+* Daily
+* Weekly
+* Monthly
+* Worker Reports
+* Attendance Reports
+* Wage Reports
+* Material Reports
+* Site Reports
+* Settlement Reports
 
-↓
+### 📄 Export
 
-Amount Payable
+* PDF
+* Excel
+* Print
+* Share
 
----
+### 💾 Backup
 
-## 📦 Material Management
+* Database Backup
+* Restore
+* Import
+* Export
 
-Track
+### 🔔 Notifications
 
-- Helmet
-- Shoes
-- Gloves
-- Tools
-- Machines
-- Pipe
-- Cement
-- Steel
-- Custom Materials
+* Pending Settlement
+* Material Return Reminder
+* Negative Balance
+* Birthday Reminder
 
-Issue Date
+### 🔐 Security
 
-Return Date
+* PIN Lock
+* Fingerprint Authentication
 
-Status
+### ⚙ Settings
 
-Quantity
-
-Notes
-
----
-
-## 📷 Photo Management
-
-- Worker Photos
-- Work Progress Photos
-- Material Photos
-
----
-
-## 💼 Salary Settlement
-
-- Settlement History
-- Remaining Balance
-- Payment Notes
-
----
-
-## 📊 Reports
-
-- Daily
-- Weekly
-- Monthly
-- Worker Report
-- Attendance Report
-- Wage Report
-- Material Report
-- Settlement Report
-
-Export
-
-- PDF
-- Excel
-- Print
-- Share
-
----
-
-## 💾 Backup & Restore
-
-- SQLite Backup
-- Restore Backup
-- Export Database
-- Import Database
-
----
-
-## 🔔 Notifications
-
-- Pending Settlement
-- Material Return Reminder
-- Negative Balance
-- Birthday Reminder
-
----
-
-## 🔐 Security
-
-- PIN Lock
-- Fingerprint Authentication
+* Light Theme
+* Dark Theme
+* Backup & Restore
+* About
 
 ---
 
 # 🚀 Technology Stack
 
-| Technology | Purpose |
-|------------|---------|
-| Flutter | Cross Platform Development |
-| Dart | Programming Language |
-| SQLite | Offline Database |
-| Riverpod | State Management |
-| Go Router | Navigation |
-| Material 3 | UI Framework |
-| Clean Architecture | Project Structure |
+* Flutter
+* Dart
+* SQLite
+* Riverpod
+* Go Router
+* Material 3
+* Clean Architecture
+* Repository Pattern
 
 ---
 
@@ -241,44 +183,46 @@ lib/
 
 ---
 
-# 🗺 Roadmap
+# 📌 Roadmap
 
-- [x] Planning
-- [ ] UI Design
-- [ ] Flutter Project Setup
-- [ ] Dashboard
-- [ ] Worker Management
-- [ ] Attendance
-- [ ] Wages
-- [ ] Advance Management
-- [ ] Work Entry
-- [ ] Material Management
-- [ ] Salary Settlement
-- [ ] Reports
-- [ ] Backup & Restore
-- [ ] Notifications
-- [ ] Testing
-- [ ] Play Store Release
+* [x] Project Planning
+* [ ] UI Design
+* [ ] Project Architecture
+* [ ] Database Design
+* [ ] Dashboard
+* [ ] Worker Management
+* [ ] Site Management
+* [ ] Attendance
+* [ ] Wage Management
+* [ ] Advance Management
+* [ ] Work Entry
+* [ ] Material Management
+* [ ] Salary Settlement
+* [ ] Reports
+* [ ] Backup & Restore
+* [ ] Notifications
+* [ ] Testing
+* [ ] Play Store Release
 
 ---
 
-# 📸 Screenshots
+# 📷 Screenshots
 
-> Screenshots will be added after the UI development phase.
+Screenshots will be added as development progresses.
 
 ---
 
 # 🤝 Contributing
 
-Contributions, ideas, and improvements are always welcome.
+Contributions, suggestions, and improvements are welcome.
 
-Please read `CONTRIBUTING.md` before creating a Pull Request.
+Please read **CONTRIBUTING.md** before submitting a pull request.
 
 ---
 
-# 📜 License
+# 📄 License
 
-This project is licensed under the **MIT License**.
+This project will be released under the **MIT License**.
 
 ---
 
@@ -290,8 +234,4 @@ Project: **AKS WorkerTrack**
 
 ---
 
-<p align="center">
-
-⭐ **If you like this project, consider giving it a Star on GitHub!** ⭐
-
-</p>
+⭐ If you like this project, don't forget to **Star** the repository.
