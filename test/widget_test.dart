@@ -1,8 +1,8 @@
 import 'package:aks_workertrack/config/app.dart';
 import 'package:aks_workertrack/models/dashboard_metrics.dart';
 import 'package:aks_workertrack/providers/dashboard_providers.dart';
-import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   testWidgets('shows the dashboard', (WidgetTester tester) async {
@@ -10,7 +10,7 @@ void main() {
       ProviderScope(
         overrides: [
           dashboardMetricsProvider.overrideWith(
-            (Ref ref) async => const DashboardMetrics(
+            (ref, date) async => const DashboardMetrics(
               totalWorkers: 0,
               presentToday: 0,
               absentToday: 0,
@@ -29,7 +29,9 @@ void main() {
         child: const WorkerTrackApp(),
       ),
     );
+
     await tester.pumpAndSettle();
+
     expect(find.text('Dashboard'), findsWidgets);
     expect(find.text('Total Workers'), findsOneWidget);
   });

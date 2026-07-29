@@ -1,29 +1,48 @@
 name: aks_workertrack
-description: Offline-first worker management for contractors.
-publish_to: none
-version: 0.1.0+1
+description: Offline-first Worker Management System for Contractors.
+publish_to: "none"
+
+version: 1.0.0+1
 
 environment:
-  sdk: ^3.12.0
+  sdk: ">=3.12.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
+
+  # State Management
   flutter_riverpod: ^3.0.3
+
+  # Navigation
   go_router: ^17.0.1
+
+  # Internationalization
   intl: ^0.20.2
+
+  # Database
   sqflite: ^2.4.2
   sqflite_common_ffi: ^2.4.0+2
   path: ^1.9.1
   path_provider: ^2.1.5
+
+  # File & Image
   file_picker: ^10.3.10
+  image_picker: ^1.1.2
+
+  # Icons
+  cupertino_icons: ^1.0.8
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
   flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
+
   assets:
-    - assets/logo/logo.png
+    - assets/images/
+    - assets/icons/
+    - assets/logo/

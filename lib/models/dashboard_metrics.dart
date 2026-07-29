@@ -14,7 +14,32 @@ class DashboardMetrics {
     required this.todayWorkValue,
   });
 
-  final int totalWorkers, presentToday, absentToday, halfDayToday, leaveToday;
-  final int activeSites, pendingSettlements, materialsIssued;
-  final double totalAdvance, totalWorkValue, outstandingBalance, todayWorkValue;
+  const DashboardMetrics.empty()
+      : totalWorkers = 0,
+        presentToday = 0,
+        absentToday = 0,
+        halfDayToday = 0,
+        leaveToday = 0,
+        activeSites = 0,
+        totalAdvance = 0,
+        totalWorkValue = 0,
+        outstandingBalance = 0,
+        pendingSettlements = 0,
+        materialsIssued = 0,
+        todayWorkValue = 0;
+
+  final int totalWorkers;
+  final int presentToday;
+  final int absentToday;
+  final int halfDayToday;
+  final int leaveToday;
+
+  final int activeSites;
+  final int pendingSettlements;
+  final int materialsIssued;
+
+  final double totalAdvance;
+  final double totalWorkValue;
+  final double outstandingBalance;
+  final double todayWorkValue;
 }
